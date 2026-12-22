@@ -1,0 +1,2 @@
+sample_id,n_kinases,n_observed_module_sites,minimum_observed_substrates,included,status,matrix_rank,trace_information,minimum_eigenvalue,maximum_eigenvalue,dominant_information_fraction,effective_rank,dominant_common_alignment,eigenvalue_tolerance
+sample_1,2,6,5,True,ok,2,10,1,9,0.90000000000000002,1.2195121951219512,0.99999999999999978,1.1990408665951691e-14

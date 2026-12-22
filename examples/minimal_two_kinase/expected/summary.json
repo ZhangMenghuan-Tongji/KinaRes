@@ -1,0 +1,13 @@
+{
+  "pairwise_resolution": 0.2,
+  "information_eigenvalues": [
+    9.0,
+    1.0
+  ],
+  "dominant_information_fraction": 0.9,
+  "selected_sites": [
+    "C_B",
+    "C_A"
+  ],
+  "final_minimum_eigenvalue": 2.0
+}

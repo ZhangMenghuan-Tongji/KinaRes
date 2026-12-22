@@ -1,0 +1,23 @@
+{
+  "kinares_version": "0.1.0",
+  "command": "resolution",
+  "input_type": "matrix",
+  "network_file": "kinase_substrate.csv",
+  "network_sha256": "e936d4a5d822efb1b0623540d0ea0b45aaab08b1c5987a2d228c8fd8bec75018",
+  "observation_file": "phosphosites.csv",
+  "observation_sha256": "325c1b3b01c3d7eff2852f948b22f6aedaa32222dac1803ca61da2f4029b036f",
+  "min_substrates": 5,
+  "include_pairs": true,
+  "kinase_column": "kinase",
+  "substrate_column": "site",
+  "site_column": "site",
+  "sample_column": "sample_id",
+  "n_unique_network_edges": 19,
+  "n_network_kinases": 4,
+  "n_samples": 3,
+  "n_calculated_resolutions": 6,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0"
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kinares"
+version = "0.1.0"
+description = "Resolution-aware analysis of kinase activity inference from phosphoproteomic coverage"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "pandas>=2.0,<3", "scipy>=1.10,<2"]
+authors = [
+  {name = "Menghuan Zhang", email = "zhangmenghuan@tongji.edu.cn"},
+  {name = "Yuwei Hua"},
+]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["phosphoproteomics", "kinase activity", "identifiability", "experimental design"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.scripts]
+kinares = "kinares.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ZhangMenghuan-Tongji/KinaRes"
+Repository = "https://github.com/ZhangMenghuan-Tongji/KinaRes"
+Issues = "https://github.com/ZhangMenghuan-Tongji/KinaRes/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

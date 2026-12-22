@@ -1,0 +1,13 @@
+sample_id,kinase,n_substrates,nearest_competitor,n_competitor_substrates,n_shared,Cmax,R,n_tied_competitors,status
+sample_1,K_A,5,K_B,5,4,0.79999999999999982,0.20000000000000018,1,ok
+sample_1,K_B,5,K_A,5,4,0.79999999999999982,0.20000000000000018,1,ok
+sample_1,K_C,5,K_A,5,0,0,1,2,ok
+sample_1,K_D,1,,,,,,,insufficient_substrates
+sample_2,K_A,5,K_B,5,3,0.59999999999999987,0.40000000000000013,1,ok
+sample_2,K_B,5,K_A,5,3,0.59999999999999987,0.40000000000000013,1,ok
+sample_2,K_C,5,K_A,5,0,0,1,2,ok
+sample_2,K_D,1,,,,,,,insufficient_substrates
+sample_3,K_A,0,,,,,,,insufficient_substrates
+sample_3,K_B,0,,,,,,,insufficient_substrates
+sample_3,K_C,5,,,,,,,no_evaluable_competitor
+sample_3,K_D,0,,,,,,,insufficient_substrates

@@ -1,0 +1,4 @@
+sample_id,n_observed_sites,n_observed_network_sites,n_unmatched_observed_sites,n_eligible_kinases,n_evaluable_scores
+sample_1,13,12,1,3,3
+sample_2,13,13,0,3,3
+sample_3,5,5,0,1,0
