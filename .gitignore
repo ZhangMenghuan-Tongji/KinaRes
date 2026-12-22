@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.whl
+results/
+example_results/
+example_resolution/
+example_spectrum/
+example_design/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.DS_Store
